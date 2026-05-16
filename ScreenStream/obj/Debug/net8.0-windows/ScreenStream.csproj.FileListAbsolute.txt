@@ -1,0 +1,14 @@
+C:\Users\joona\Desktop\Share Screen\ScreenStream\bin\Debug\net8.0-windows\ScreenStream.exe
+C:\Users\joona\Desktop\Share Screen\ScreenStream\bin\Debug\net8.0-windows\ScreenStream.deps.json
+C:\Users\joona\Desktop\Share Screen\ScreenStream\bin\Debug\net8.0-windows\ScreenStream.runtimeconfig.json
+C:\Users\joona\Desktop\Share Screen\ScreenStream\bin\Debug\net8.0-windows\ScreenStream.dll
+C:\Users\joona\Desktop\Share Screen\ScreenStream\bin\Debug\net8.0-windows\ScreenStream.pdb
+C:\Users\joona\Desktop\Share Screen\ScreenStream\obj\Debug\net8.0-windows\ScreenStream.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joona\Desktop\Share Screen\ScreenStream\obj\Debug\net8.0-windows\ScreenStream.AssemblyInfoInputs.cache
+C:\Users\joona\Desktop\Share Screen\ScreenStream\obj\Debug\net8.0-windows\ScreenStream.AssemblyInfo.cs
+C:\Users\joona\Desktop\Share Screen\ScreenStream\obj\Debug\net8.0-windows\ScreenStream.csproj.CoreCompileInputs.cache
+C:\Users\joona\Desktop\Share Screen\ScreenStream\obj\Debug\net8.0-windows\ScreenStream.dll
+C:\Users\joona\Desktop\Share Screen\ScreenStream\obj\Debug\net8.0-windows\refint\ScreenStream.dll
+C:\Users\joona\Desktop\Share Screen\ScreenStream\obj\Debug\net8.0-windows\ScreenStream.pdb
+C:\Users\joona\Desktop\Share Screen\ScreenStream\obj\Debug\net8.0-windows\ScreenStream.genruntimeconfig.cache
+C:\Users\joona\Desktop\Share Screen\ScreenStream\obj\Debug\net8.0-windows\ref\ScreenStream.dll
